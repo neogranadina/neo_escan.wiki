@@ -1,0 +1,1 @@
+Wiki para hacer seguimiento durante el desarrollo del aplicativo
